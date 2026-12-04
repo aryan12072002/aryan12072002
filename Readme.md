@@ -178,31 +178,6 @@ real-world engineering problems.
 
 ---
 
-# 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=aryan12072002&show_icons=true&theme=radical&hide_border=true&count_private=true"
-    height="180"
-    alt="Aryan's GitHub Stats"
-  />
-
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=aryan12072002&theme=radical&hide_border=true"
-    height="180"
-    alt="GitHub Streak"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryan12072002&layout=compact&theme=radical&hide_border=true&langs_count=10"
-    height="180"
-    alt="Top Languages"
-  />
-</p>
-
----
 
 
 
